@@ -182,8 +182,8 @@ export const AGENT_TARGETS: AgentTarget[] = [
 export const VIDEO_SHOWCASES: VideoShowcase[] = [
   {
     id: 'test-ai-video',
-    src: '/blocky-toy/showcase-film-540p.mp4',
-    poster: '/blocky-toy/scene-dialogue-twoshot.png',
+    src: '/media/blocky-toy/showcase-film-540p.mp4',
+    poster: '/media/blocky-toy/scene-dialogue-twoshot.png',
     title: 'The Last Little Light',
     project: 'test-ai-video',
     mode: 'Idea Mode',
@@ -195,8 +195,8 @@ export const VIDEO_SHOWCASES: VideoShowcase[] = [
   },
   {
     id: 'test-4',
-    src: '/blocky-toy/test4-sepuluh-tahun-lagi-540p.mp4',
-    poster: '/blocky-toy/test4-dialogue-bench.png',
+    src: '/media/blocky-toy/test4-sepuluh-tahun-lagi-540p.mp4',
+    poster: '/media/blocky-toy/test4-dialogue-bench.png',
     title: '10 Tahun Lagi',
     project: 'test-4',
     mode: 'Idea Mode',
@@ -211,7 +211,7 @@ export const VIDEO_SHOWCASES: VideoShowcase[] = [
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: 'world-masterplan',
-    src: '/blocky-toy/world-aerial-masterplan.png',
+    src: '/media/blocky-toy/world-aerial-masterplan.png',
     title: 'Urban Masterplan & Connected Districts',
     project: 'test-ai-video',
     category: 'worldbuilding',
@@ -220,7 +220,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'world-avenue',
-    src: '/blocky-toy/world-street-avenue.png',
+    src: '/media/blocky-toy/world-street-avenue.png',
     title: 'Main Commercial Avenue & Traffic',
     project: 'test-ai-video',
     category: 'worldbuilding',
@@ -229,7 +229,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'cast-front',
-    src: '/blocky-toy/cast-diversity-front.png',
+    src: '/media/blocky-toy/cast-diversity-front.png',
     title: '8-Character Cast Turnaround (Front)',
     project: 'test-ai-video',
     category: 'characters',
@@ -238,7 +238,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'cast-back',
-    src: '/blocky-toy/cast-diversity-back.png',
+    src: '/media/blocky-toy/cast-diversity-back.png',
     title: '8-Character Cast Turnaround (360° Back)',
     project: 'test-ai-video',
     category: 'characters',
@@ -247,7 +247,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'scene-dialogue',
-    src: '/blocky-toy/scene-dialogue-twoshot.png',
+    src: '/media/blocky-toy/scene-dialogue-twoshot.png',
     title: 'Moonlit Streetlamp Dialogue Two-Shot',
     project: 'test-ai-video',
     category: 'dialogue',
@@ -256,7 +256,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'dialogue-qa',
-    src: '/blocky-toy/dialogue-qa-reaction.png',
+    src: '/media/blocky-toy/dialogue-qa-reaction.png',
     title: 'Dialogue QA — Listener Reaction & Gaze',
     project: 'test-ai-video',
     category: 'dialogue',
@@ -265,7 +265,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test1-aerial',
-    src: '/blocky-toy/test1-aerial-neighborhood.png',
+    src: '/media/blocky-toy/test1-aerial-neighborhood.png',
     title: 'Jalan Kenanga Residential Block',
     project: 'test-1 (Rumah Sebelah)',
     category: 'worldbuilding',
@@ -274,7 +274,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test1-cast',
-    src: '/blocky-toy/test1-cast-lineup.png',
+    src: '/media/blocky-toy/test1-cast-lineup.png',
     title: 'Locked Cast Lineup + Animal Rig',
     project: 'test-1 (Rumah Sebelah)',
     category: 'characters',
@@ -283,7 +283,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test1-dialogue',
-    src: '/blocky-toy/test1-dialogue-twoshot.png',
+    src: '/media/blocky-toy/test1-dialogue-twoshot.png',
     title: 'Scene 4 — OTS Dialogue Two-Shot',
     project: 'test-1 (Rumah Sebelah)',
     category: 'dialogue',
@@ -292,7 +292,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test2-cat-gate',
-    src: '/blocky-toy/test2-cat-gate-contact.png',
+    src: '/media/blocky-toy/test2-cat-gate-contact.png',
     title: 'Articulated Gate & Surface-Aware Cat Contact',
     project: 'test-2 (Rumah Sebelah v2)',
     category: 'worldbuilding',
@@ -301,7 +301,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test2-morning',
-    src: '/blocky-toy/test2-morning-finale.png',
+    src: '/media/blocky-toy/test2-morning-finale.png',
     title: 'Golden-Hour Neighborhood Finale',
     project: 'test-2 (Rumah Sebelah v2)',
     category: 'atmosphere',
@@ -310,7 +310,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test3-aerial',
-    src: '/blocky-toy/test3-aerial-street.png',
+    src: '/media/blocky-toy/test3-aerial-street.png',
     title: 'Dawn Neighborhood & Recessed Windows',
     project: 'test-3 (Rumah Sebelah v3)',
     category: 'art-direction',
@@ -319,7 +319,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test3-porch',
-    src: '/blocky-toy/test3-porch-dialogue.png',
+    src: '/media/blocky-toy/test3-porch-dialogue.png',
     title: 'Porch Dialogue & Warm Interior Light',
     project: 'test-3 (Rumah Sebelah v3)',
     category: 'dialogue',
@@ -328,7 +328,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test4-cast',
-    src: '/blocky-toy/test4-cast-lineup.png',
+    src: '/media/blocky-toy/test4-cast-lineup.png',
     title: '7-Character Cast + A-Line Garment Geometry',
     project: 'test-4 (10 Tahun Lagi)',
     category: 'characters',
@@ -337,7 +337,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test4-dusk',
-    src: '/blocky-toy/test4-aerial-dusk.png',
+    src: '/media/blocky-toy/test4-aerial-dusk.png',
     title: 'Dusk Intersection & Curb-Filleted Traffic',
     project: 'test-4 (10 Tahun Lagi)',
     category: 'worldbuilding',
@@ -346,7 +346,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test4-bench',
-    src: '/blocky-toy/test4-dialogue-bench.png',
+    src: '/media/blocky-toy/test4-dialogue-bench.png',
     title: 'Reels 9:16 Dusk Bench Synthesis',
     project: 'test-4 (10 Tahun Lagi)',
     category: 'dialogue',
@@ -356,7 +356,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'test4-finale',
-    src: '/blocky-toy/test4-finale-street.png',
+    src: '/media/blocky-toy/test4-finale-street.png',
     title: 'Reels 9:16 Rising Street Finale',
     project: 'test-4 (10 Tahun Lagi)',
     category: 'atmosphere',
@@ -366,7 +366,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'atmosphere-grid',
-    src: '/blocky-toy/atmosphere-comparison-grid.png',
+    src: '/media/blocky-toy/atmosphere-comparison-grid.png',
     title: '4-Period Diurnal Lighting Comparison',
     project: 'atmosphere-visual-test',
     category: 'atmosphere',
@@ -375,7 +375,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'atmosphere-transition',
-    src: '/blocky-toy/atmosphere-transition-dusk.png',
+    src: '/media/blocky-toy/atmosphere-transition-dusk.png',
     title: 'Afternoon → Dusk Continuity (~17:49)',
     project: 'atmosphere-visual-test',
     category: 'atmosphere',
@@ -384,7 +384,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'art-direction-grid',
-    src: '/blocky-toy/art-direction-comparison-grid.png',
+    src: '/media/blocky-toy/art-direction-comparison-grid.png',
     title: 'Art Direction Exploration (A / B / C / D)',
     project: 'art-direction-exploration',
     category: 'art-direction',
