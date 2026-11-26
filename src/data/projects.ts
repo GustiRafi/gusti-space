@@ -8,11 +8,26 @@ export interface Project {
   status: ProjectStatus;
   statusLabel: string;
   year: string;
+  docs?: string;
+  npm?: string;
   github?: string;
   demo?: string;
 }
 
 export const projects: Project[] = [
+  {
+    id: '0',
+    title: 'blocky-toy',
+    description:
+      'Portable Agent Skill (SKILL.md) and npm CLI installer for creating coherent, story-driven code-based 3D animated videos with worldbuilding, lip-sync, and automated QA.',
+    stack: 'Node.js ESM, SKILL.md, Three.js / R3F, msedge-tts, FFmpeg',
+    status: 'shipped',
+    statusLabel: 'npm v1.1.0',
+    year: '2026',
+    docs: '/blocky-toy',
+    npm: 'https://www.npmjs.com/package/blocky-toy',
+    github: 'https://github.com/GustiRafi/blocky-toy',
+  },
   {
     id: '1',
     title: 'ata-tour-backoffice',

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Project } from '@/data/projects';
 
 interface ProjectItemProps {
@@ -25,9 +26,18 @@ const ProjectItem = ({ project }: ProjectItemProps) => {
       <div className="flex items-start justify-between gap-4 mb-3">
         <h3 className="font-semibold text-foreground flex items-center gap-2">
           <span className="text-dim text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-100">›</span>
-          <span className="group-hover:underline underline-offset-2 decoration-border-dashed">
-            {project.title}
-          </span>
+          {project.docs ? (
+            <Link
+              to={project.docs}
+              className="group-hover:underline underline-offset-2 decoration-border-dashed"
+            >
+              {project.title}
+            </Link>
+          ) : (
+            <span className="group-hover:underline underline-offset-2 decoration-border-dashed">
+              {project.title}
+            </span>
+          )}
         </h3>
         <div className="flex items-center gap-3 text-xs shrink-0">
           <span className="text-dim">{project.year}</span>
@@ -44,13 +54,35 @@ const ProjectItem = ({ project }: ProjectItemProps) => {
       </p>
 
       {/* Footer */}
-      <div className="flex items-center justify-between gap-4 pl-4">
+      <div className="flex flex-wrap items-center justify-between gap-4 pl-4">
         <span className="text-xs text-dim flex items-center gap-1.5">
           <span className="opacity-60">⚙</span>
           {project.stack}
         </span>
-        
+
         <div className="flex gap-4 text-xs">
+          {project.docs && (
+            <Link
+              to={project.docs}
+              aria-label={`Documentation for ${project.title}`}
+              className="text-foreground link-hover flex items-center gap-1"
+            >
+              <span className="text-dim text-[10px]">→</span>
+              docs
+            </Link>
+          )}
+          {project.npm && (
+            <a
+              href={project.npm}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`npm package for ${project.title}`}
+              className="text-muted-foreground link-external hover:text-foreground flex items-center gap-1"
+            >
+              <span className="text-dim text-[10px]">↗</span>
+              npm
+            </a>
+          )}
           {project.github && (
             <a
               href={project.github}
